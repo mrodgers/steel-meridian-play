@@ -1,2 +1,1 @@
-# steel-meridian-play
-Playable Steel Meridian HTML v21 — open the GitHub Pages site to play in the browser.
+Play Steel Meridian HTML v21 in the browser from this repository's GitHub Pages site.
